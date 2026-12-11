@@ -12,3 +12,8 @@ nltk
 datasets
 tensorflow
 transformers
+torch
+accelerate
+peft
+trl
+evaluate
